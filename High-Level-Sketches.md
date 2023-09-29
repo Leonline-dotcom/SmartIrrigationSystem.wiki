@@ -1,5 +1,9 @@
 The Abstract sketch of how the UI, Backend, Databases, and Hardware would interact with each other!
 
+![IMG_3257 jpg](https://github.com/Leonline-dotcom/SmartIrrigationSystem/assets/70406606/8795fb58-151b-4fc2-814d-7386436c6fd3)
+![IMG_3255](https://github.com/Leonline-dotcom/SmartIrrigationSystem/assets/70406606/f98eb7a4-d199-4c03-9695-08cbe8a45585)
+![IMG_3256](https://github.com/Leonline-dotcom/SmartIrrigationSystem/assets/70406606/05de1bcb-b49b-43f1-a6af-c064115c15d4)
+![IMG_3254](https://github.com/Leonline-dotcom/SmartIrrigationSystem/assets/70406606/91560f63-add8-44d3-833b-d34d4bb8a406)
 
 
 The schematic for the Irrigation System:
